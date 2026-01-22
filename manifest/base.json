@@ -7,8 +7,8 @@
   },
 
   "icons": {
-    "16": "icon-19.png",
-    "48": "icon-38.png"
+    "16": "icons/icon-19.png",
+    "48": "icons/icon-38.png"
   },
 
   "permissions": ["activeTab", "storage"],
