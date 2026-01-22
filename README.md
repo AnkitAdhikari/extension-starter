@@ -84,6 +84,7 @@ scripts/
 - Use `pnpm dev` for live reloading during development
 - Test builds frequently in your target browser
 - Use the shared message system for communication between extension parts
+- Pre-commit hooks automatically run linting and formatting—use `git commit --no-verify` to skip if needed
 - For debugging, check browser dev tools and extension console
 
 ## License
