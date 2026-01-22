@@ -1,1 +1,0 @@
-import{b as o}from"../assets/browser-polyfill-D6ovI04A.js";function n(t){return typeof t=="object"&&t!==null&&"type"in t&&typeof t.type=="string"}o.runtime.onMessage.addListener(t=>{n(t)&&t.type==="ACTION_CLICKED"&&console.log("Toolbar button clicked on this page")});
