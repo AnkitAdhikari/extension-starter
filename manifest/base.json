@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Workspace",
+
+  "action": {
+    "default_title": "Tab Workspace"
+  },
+
+  "icons": {
+    "16": "icon-19.png",
+    "48": "icon-38.png"
+  },
+
+  "permissions": ["activeTab", "storage"],
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/index.js"]
+    }
+  ]
+}

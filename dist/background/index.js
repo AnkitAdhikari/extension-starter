@@ -1,0 +1,1 @@
+import{b as e}from"../assets/browser-polyfill-D6ovI04A.js";e.runtime.onInstalled.addListener(()=>{console.log("Tab Workspace installed")});e.action.onClicked.addListener(async s=>{s.id&&await e.tabs.sendMessage(s.id,{type:"ACTION_CLICKED"})});
