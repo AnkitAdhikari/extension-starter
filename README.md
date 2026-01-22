@@ -70,6 +70,10 @@ manifest/
 
 scripts/
 └── build.js              # Manifest merging script
+
+.gitignore                # Git ignore rules
+.husky/pre-commit         # Pre-commit hook for linting/formatting
+README.md                 # This file
 ```
 
 ## Customization
